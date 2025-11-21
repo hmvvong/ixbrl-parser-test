@@ -1,0 +1,3920 @@
+[
+    {
+        "label": "Nevada",
+        "tag": "dei:EntityIncorporationStateCountryCode",
+        "value": "Nevada",
+        "table": "FOCUS\nUNIVERSAL INC."
+    },
+    {
+        "label": "Nevada",
+        "tag": "dei:EntityTaxIdentificationNumber",
+        "value": "46-3355876",
+        "table": "FOCUS\nUNIVERSAL INC."
+    },
+    {
+        "label": "2311 E. Locust Court,Ontario,CA",
+        "tag": "dei:EntityAddressAddressLine1",
+        "value": "2311 E. Locust Court",
+        "table": "46-3355876"
+    },
+    {
+        "label": "2311 E. Locust Court,Ontario,CA",
+        "tag": "dei:EntityAddressCityOrTown",
+        "value": "Ontario",
+        "table": "46-3355876"
+    },
+    {
+        "label": "2311 E. Locust Court,Ontario,CA",
+        "tag": "dei:EntityAddressStateOrProvince",
+        "value": "CA",
+        "table": "46-3355876"
+    },
+    {
+        "label": "2311 E. Locust Court,Ontario,CA",
+        "tag": "dei:EntityAddressPostalZipCode",
+        "value": "91761",
+        "table": "46-3355876"
+    },
+    {
+        "label": "Common Stock, $0.001 par value",
+        "tag": "dei:Security12bTitle",
+        "value": "Common Stock, $0.001 par value",
+        "table": "(626)272-3883"
+    },
+    {
+        "label": "Common Stock, $0.001 par value",
+        "tag": "dei:TradingSymbol",
+        "value": "FCUV",
+        "table": "(626)272-3883"
+    },
+    {
+        "label": "Common Stock, $0.001 par value",
+        "tag": "dei:SecurityExchangeName",
+        "value": "Nasdaq",
+        "table": "(626)272-3883"
+    },
+    {
+        "label": "Non-accelerated filer\u2612",
+        "tag": "dei:EntityFilerCategory",
+        "value": "Non-accelerated filer",
+        "table": "None"
+    },
+    {
+        "label": "Non-accelerated filer\u2612",
+        "tag": "dei:EntitySmallBusiness",
+        "value": "\u2612",
+        "table": "None"
+    },
+    {
+        "label": "Emerging growth company\u2610",
+        "tag": "dei:EntityEmergingGrowthCompany",
+        "value": "\u2610",
+        "table": "None"
+    },
+    {
+        "label": "Cash",
+        "tag": "us-gaap:Cash",
+        "value": "410,884",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Cash",
+        "tag": "us-gaap:Cash",
+        "value": "3,589,318",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accounts receivable, net",
+        "tag": "us-gaap:AccountsReceivableNetCurrent",
+        "value": "7,125",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accounts receivable, net",
+        "tag": "us-gaap:AccountsReceivableNetCurrent",
+        "value": "5,584",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Inventories, net",
+        "tag": "us-gaap:InventoryNet",
+        "value": "138,370",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Inventories, net",
+        "tag": "us-gaap:InventoryNet",
+        "value": "126,071",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Prepaid expenses",
+        "tag": "us-gaap:PrepaidExpenseCurrent",
+        "value": "107,969",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Prepaid expenses",
+        "tag": "us-gaap:PrepaidExpenseCurrent",
+        "value": "100,730",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Marketable securities",
+        "tag": "us-gaap:MarketableSecurities",
+        "value": "43,548",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Marketable securities",
+        "tag": "us-gaap:MarketableSecurities",
+        "value": "24,660",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Deposits \u2013 current portion",
+        "tag": "us-gaap:DepositsAssetsCurrent",
+        "value": "63,181",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Deposits \u2013 current portion",
+        "tag": "us-gaap:DepositsAssetsCurrent",
+        "value": "\u2013",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Current Assets",
+        "tag": "us-gaap:AssetsCurrent",
+        "value": "771,077",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Current Assets",
+        "tag": "us-gaap:AssetsCurrent",
+        "value": "3,846,363",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Property and equipment, net",
+        "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+        "value": "71,710",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Property and equipment, net",
+        "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+        "value": "60,485",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Operating lease right-of-use asset",
+        "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+        "value": "37,658",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Operating lease right-of-use asset",
+        "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+        "value": "108,270",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Deposits",
+        "tag": "us-gaap:DepositsAssetsNoncurrent",
+        "value": "\u2013",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Deposits",
+        "tag": "us-gaap:DepositsAssetsNoncurrent",
+        "value": "65,195",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Assets",
+        "tag": "us-gaap:Assets",
+        "value": "880,445",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Assets",
+        "tag": "us-gaap:Assets",
+        "value": "4,080,313",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accounts payable and accrued liabilities",
+        "tag": "us-gaap:AccountsPayableAndAccruedLiabilitiesCurrent",
+        "value": "685,104",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accounts payable and accrued liabilities",
+        "tag": "us-gaap:AccountsPayableAndAccruedLiabilitiesCurrent",
+        "value": "702,065",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Other current liabilities",
+        "tag": "us-gaap:OtherLiabilitiesCurrent",
+        "value": "\u2013",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Other current liabilities",
+        "tag": "us-gaap:OtherLiabilitiesCurrent",
+        "value": "68,204",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Lease liability, current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+        "value": "20,534",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Lease liability, current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+        "value": "106,706",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Current Liabilities",
+        "tag": "us-gaap:LiabilitiesCurrent",
+        "value": "705,638",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Current Liabilities",
+        "tag": "us-gaap:LiabilitiesCurrent",
+        "value": "876,975",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Lease liability, less current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+        "value": "\u2013",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Lease liability, less current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+        "value": "8,114",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Non-Current Liabilities",
+        "tag": "us-gaap:LiabilitiesNoncurrent",
+        "value": "\u2013",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Non-Current Liabilities",
+        "tag": "us-gaap:LiabilitiesNoncurrent",
+        "value": "8,114",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Liabilities",
+        "tag": "us-gaap:Liabilities",
+        "value": "705,638",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Liabilities",
+        "tag": "us-gaap:Liabilities",
+        "value": "885,089",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockParOrStatedValuePerShare",
+        "value": "0.001",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockParOrStatedValuePerShare",
+        "value": "0.001",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockSharesAuthorized",
+        "value": "15,000,000",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockSharesAuthorized",
+        "value": "15,000,000",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockSharesIssued",
+        "value": "7,386,705",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockSharesOutstanding",
+        "value": "7,386,705",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockSharesIssued",
+        "value": "7,153,647",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockSharesOutstanding",
+        "value": "7,153,647",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockValue",
+        "value": "7,387",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Common stock, par value $0.001per share,15,000,000shares authorized;7,386,705and7,153,647shares issued and outstanding as of September 30, 2025 and December 31, 2024, respectively",
+        "tag": "us-gaap:CommonStockValue",
+        "value": "7,154",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Treasury stock at cost (58,038and348,968shares held at September 30, 2025 and December 31, 2024, respectively)",
+        "tag": "us-gaap:TreasuryStockCommonShares",
+        "value": "58,038",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Treasury stock at cost (58,038and348,968shares held at September 30, 2025 and December 31, 2024, respectively)",
+        "tag": "us-gaap:TreasuryStockCommonShares",
+        "value": "348,968",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Treasury stock at cost (58,038and348,968shares held at September 30, 2025 and December 31, 2024, respectively)",
+        "tag": "us-gaap:TreasuryStockCommonValue",
+        "value": "249,676",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Treasury stock at cost (58,038and348,968shares held at September 30, 2025 and December 31, 2024, respectively)",
+        "tag": "us-gaap:TreasuryStockCommonValue",
+        "value": "1,055,592",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Additional paid-in capital",
+        "tag": "us-gaap:AdditionalPaidInCapital",
+        "value": "30,105,018",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Additional paid-in capital",
+        "tag": "us-gaap:AdditionalPaidInCapital",
+        "value": "30,025,587",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Shares to be issued, common shares",
+        "tag": "FCUV:SharesToBeIssuedCommonSharesValue",
+        "value": "52,733",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Shares to be issued, common shares",
+        "tag": "FCUV:SharesToBeIssuedCommonSharesValue",
+        "value": "25,573",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accumulated deficit",
+        "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+        "value": "29,705,709",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accumulated deficit",
+        "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+        "value": "25,782,308",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accumulated other comprehensive loss",
+        "tag": "us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "value": "34,946",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Accumulated other comprehensive loss",
+        "tag": "us-gaap:AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "value": "25,190",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Stockholders' Equity",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "174,807",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Stockholders' Equity",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "3,195,224",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Liabilities and Stockholders' Equity",
+        "tag": "us-gaap:LiabilitiesAndStockholdersEquity",
+        "value": "880,445",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Total Liabilities and Stockholders' Equity",
+        "tag": "us-gaap:LiabilitiesAndStockholdersEquity",
+        "value": "4,080,313",
+        "table": "CONDENSED CONSOLIDATED BALANCE SHEETS"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:Revenues",
+        "value": "28,689",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:Revenues",
+        "value": "74,215",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:Revenues",
+        "value": "254,274",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:Revenues",
+        "value": "264,954",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "30,301",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "42,530",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "237,754",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "127,686",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gross profit (loss)",
+        "tag": "us-gaap:GrossProfit",
+        "value": "1,612",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gross profit (loss)",
+        "tag": "us-gaap:GrossProfit",
+        "value": "31,685",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gross profit (loss)",
+        "tag": "us-gaap:GrossProfit",
+        "value": "16,520",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gross profit (loss)",
+        "tag": "us-gaap:GrossProfit",
+        "value": "137,268",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "2,374",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "30,936",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "58,774",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "96,027",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Compensation - officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "124,981",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Compensation - officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "575,255",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Compensation - officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "375,725",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Compensation - officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "687,303",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "288,078",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "308,516",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "1,127,633",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "948,041",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "321,917",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "278,336",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "1,224,063",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "985,368",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "441,414",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "585,491",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "1,224,988",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "1,612,735",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total operating expenses",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "1,178,764",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total operating expenses",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "1,778,534",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total operating expenses",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "4,011,183",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total operating expenses",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "4,329,474",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "1,180,376",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "1,746,849",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "3,994,663",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "4,192,206",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest income, net",
+        "tag": "us-gaap:InterestIncomeExpenseNet",
+        "value": "5,747",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest income, net",
+        "tag": "us-gaap:InterestIncomeExpenseNet",
+        "value": "14,001",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest income, net",
+        "tag": "us-gaap:InterestIncomeExpenseNet",
+        "value": "39,765",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest income, net",
+        "tag": "us-gaap:InterestIncomeExpenseNet",
+        "value": "2,653",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest (expense) - related party",
+        "tag": "us-gaap:InterestExpenseOther",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest (expense) - related party",
+        "tag": "us-gaap:InterestExpenseOther",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest (expense) - related party",
+        "tag": "us-gaap:InterestExpenseOther",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Interest (expense) - related party",
+        "tag": "us-gaap:InterestExpenseOther",
+        "value": "89,098",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gain on disposed of property",
+        "tag": "us-gaap:GainLossOnSaleOfProperty",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gain on disposed of property",
+        "tag": "us-gaap:GainLossOnSaleOfProperty",
+        "value": "3,181,706",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gain on disposed of property",
+        "tag": "us-gaap:GainLossOnSaleOfProperty",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gain on disposed of property",
+        "tag": "us-gaap:GainLossOnSaleOfProperty",
+        "value": "3,181,706",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Unrealized gain (loss) on marketable equity securities",
+        "tag": "us-gaap:DebtAndEquitySecuritiesUnrealizedGainLoss",
+        "value": "4,135",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Unrealized gain (loss) on marketable equity securities",
+        "tag": "us-gaap:DebtAndEquitySecuritiesUnrealizedGainLoss",
+        "value": "537",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Unrealized gain (loss) on marketable equity securities",
+        "tag": "us-gaap:DebtAndEquitySecuritiesUnrealizedGainLoss",
+        "value": "18,888",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Unrealized gain (loss) on marketable equity securities",
+        "tag": "us-gaap:DebtAndEquitySecuritiesUnrealizedGainLoss",
+        "value": "9,692",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Rental income",
+        "tag": "us-gaap:RentalIncomeNonoperating",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Rental income",
+        "tag": "us-gaap:RentalIncomeNonoperating",
+        "value": "13,849",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Rental income",
+        "tag": "us-gaap:RentalIncomeNonoperating",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Rental income",
+        "tag": "us-gaap:RentalIncomeNonoperating",
+        "value": "96,541",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other income, net",
+        "tag": "us-gaap:OtherNonoperatingIncomeExpense",
+        "value": "4,119",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other income, net",
+        "tag": "us-gaap:OtherNonoperatingIncomeExpense",
+        "value": "6,541",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other income, net",
+        "tag": "us-gaap:OtherNonoperatingIncomeExpense",
+        "value": "12,609",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other income, net",
+        "tag": "us-gaap:OtherNonoperatingIncomeExpense",
+        "value": "49,143",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "14,001",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "3,215,560",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "71,262",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "3,231,253",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
+        "value": "1,166,375",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
+        "value": "1,468,711",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
+        "value": "3,923,401",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
+        "value": "960,953",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from discontinued operations, net of tax",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from discontinued operations, net of tax",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "26,784",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from discontinued operations, net of tax",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Income (loss) from discontinued operations, net of tax",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "277,823",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,166,375",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,441,927",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "3,923,401",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,238,776",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Foreign currency translation income (loss)",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentBeforeTax",
+        "value": "677",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Foreign currency translation income (loss)",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentBeforeTax",
+        "value": "2,735",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Foreign currency translation income (loss)",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentBeforeTax",
+        "value": "9,756",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Foreign currency translation income (loss)",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentBeforeTax",
+        "value": "11,011",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total comprehensive loss",
+        "tag": "us-gaap:ComprehensiveIncomeNetOfTax",
+        "value": "1,165,698",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total comprehensive loss",
+        "tag": "us-gaap:ComprehensiveIncomeNetOfTax",
+        "value": "1,439,192",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total comprehensive loss",
+        "tag": "us-gaap:ComprehensiveIncomeNetOfTax",
+        "value": "3,933,157",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Total comprehensive loss",
+        "tag": "us-gaap:ComprehensiveIncomeNetOfTax",
+        "value": "1,249,787",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsPerBasicShare",
+        "value": "0.16",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsPerBasicShare",
+        "value": "0.22",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsPerBasicShare",
+        "value": "0.54",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Continuing operations",
+        "tag": "us-gaap:IncomeLossFromContinuingOperationsPerBasicShare",
+        "value": "0.15",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Discontinued operations",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Discontinued operations",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare",
+        "value": "0.00",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Discontinued operations",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Discontinued operations",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare",
+        "value": "0.04",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Basic net loss per share",
+        "tag": "us-gaap:EarningsPerShareBasic",
+        "value": "0.16",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Basic net loss per share",
+        "tag": "us-gaap:EarningsPerShareBasic",
+        "value": "0.22",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Basic net loss per share",
+        "tag": "us-gaap:EarningsPerShareBasic",
+        "value": "0.54",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Basic net loss per share",
+        "tag": "us-gaap:EarningsPerShareBasic",
+        "value": "0.19",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+        "value": "7,357,465",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+        "value": "7,357,465",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+        "value": "6,572,483",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+        "value": "6,572,483",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+        "value": "7,260,223",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+        "value": "7,260,223",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+        "value": "6,512,469",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Weighted Average Number of Common Shares Outstanding: Basic and Fully Diluted",
+        "tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+        "value": "6,512,469",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "7,218,838",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,219",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,219",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "173,838",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "29,564,293",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "22,864",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "28,539,334",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "35,623",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "845,581",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "10,284",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "10,284",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "89,332",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "29,869",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "119,201",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Purchase of treasury stock",
+        "tag": "us-gaap:StockRepurchasedDuringPeriodValue",
+        "value": "75,838",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Purchase of treasury stock",
+        "tag": "us-gaap:StockRepurchasedDuringPeriodValue",
+        "value": "75,838",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesNewIssues",
+        "value": "167,867",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "168",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "441,109",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "441,277",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other comprehensive income",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "677",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other comprehensive income",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "677",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,166,375",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,166,375",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "7,386,705",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,387",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,387",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "249,676",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "30,105,018",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "52,733",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "29,705,709",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "34,946",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "174,807",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "6,486,776",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "6,487",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "6,487",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "385,686",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "26,807,599",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "15,968",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "25,262,873",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "21,840",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 June 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "1,159,655",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "36,995",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "36,995",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "89,335",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "4,480",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "93,815",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesOther",
+        "value": "375,000",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueOther",
+        "value": "375",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueOther",
+        "value": "1,085,625",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueOther",
+        "value": "1,086,000",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesNewIssues",
+        "value": "430,000",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "430",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "1,289,570",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "1,290,000",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:StockRepurchasedAndRetiredDuringPeriodShares",
+        "value": "3,000",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "3",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "48,362",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "48,359",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation related to discount on shares sold to related parties",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalStockIssuedIssuanceCosts",
+        "value": "340,000",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation related to discount on shares sold to related parties",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalStockIssuedIssuanceCosts",
+        "value": "340,000",
+        "table": ""
+    },
+    {
+        "label": "Other comprehensive loss",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "2,735",
+        "table": ""
+    },
+    {
+        "label": "Other comprehensive loss",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "2,735",
+        "table": ""
+    },
+    {
+        "label": "Net income",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,441,927",
+        "table": ""
+    },
+    {
+        "label": "Net income",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,441,927",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "7,291,776",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,292",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,292",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "385,686",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "29,649,124",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "20,448",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "23,820,946",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "24,575",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "5,445,657",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "7,153,647",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,154",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,154",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "1,055,592",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "30,025,587",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "25,573",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "25,782,308",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "25,190",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "3,195,224",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "30,852",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "30,852",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesShareBasedCompensation",
+        "value": "10,053",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "10",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "281,892",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "27,160",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "309,062",
+        "table": ""
+    },
+    {
+        "label": "Purchase of treasury stock",
+        "tag": "us-gaap:StockRepurchasedDuringPeriodValue",
+        "value": "249,675",
+        "table": ""
+    },
+    {
+        "label": "Purchase of treasury stock",
+        "tag": "us-gaap:StockRepurchasedDuringPeriodValue",
+        "value": "249,675",
+        "table": ""
+    },
+    {
+        "label": "Stock split rounding up",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesStockSplits",
+        "value": "309,281",
+        "table": ""
+    },
+    {
+        "label": "Stock split rounding up",
+        "tag": "FCUV:StockIssuedDuringPeriodValueStockSplits",
+        "value": "309",
+        "table": ""
+    },
+    {
+        "label": "Stock split rounding up",
+        "tag": "FCUV:StockIssuedDuringPeriodValueStockSplits",
+        "value": "309",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:StockRepurchasedAndRetiredDuringPeriodShares",
+        "value": "348,968",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "349",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "1,055,591",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "1,055,242",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesNewIssues",
+        "value": "262,692",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "263",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "822,238",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for cash",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueNewIssues",
+        "value": "822,501",
+        "table": ""
+    },
+    {
+        "label": "Other comprehensive loss",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "9,756",
+        "table": ""
+    },
+    {
+        "label": "Other comprehensive loss",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "9,756",
+        "table": ""
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "3,923,401",
+        "table": ""
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "3,923,401",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "7,386,705",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,387",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,387",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "249,676",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "30,105,018",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "52,733",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "29,705,709",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "34,946",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2025",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "174,807",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "6,477,182",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "6,477",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "6,477",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "434,048",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "26,494,455",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "74,476",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "22,582,170",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "13,564",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 December 31, 2023",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "3,545,626",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "110,985",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - options",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalShareBasedCompensationStockOptionsRequisiteServicePeriodRecognition",
+        "value": "110,985",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesShareBasedCompensation",
+        "value": "12,594",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "13",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "376,848",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "54,028",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation - shares",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueShareBasedCompensation",
+        "value": "322,833",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:StockRepurchasedAndRetiredDuringPeriodShares",
+        "value": "3,000",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "3",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "48,362",
+        "table": ""
+    },
+    {
+        "label": "Retirement of treasury stock",
+        "tag": "us-gaap:TreasuryStockValueAcquiredCostMethod",
+        "value": "48,359",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesOther",
+        "value": "375,000",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueOther",
+        "value": "375",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueOther",
+        "value": "1,085,625",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "us-gaap:StockIssuedDuringPeriodValueOther",
+        "value": "1,086,000",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "FCUV:StockIssuedDuringPeriodSharesPrivatePlacement",
+        "value": "430,000",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "FCUV:StockIssuedDuringPeriodValuePrivatePlacement",
+        "value": "430",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "FCUV:StockIssuedDuringPeriodValuePrivatePlacement",
+        "value": "1,289,570",
+        "table": ""
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "FCUV:StockIssuedDuringPeriodValuePrivatePlacement",
+        "value": "1,290,000",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation related to discount on shares sold to related parties",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalStockIssuedIssuanceCosts",
+        "value": "340,000",
+        "table": ""
+    },
+    {
+        "label": "Stock based compensation related to discount on shares sold to related parties",
+        "tag": "us-gaap:AdjustmentsToAdditionalPaidInCapitalStockIssuedIssuanceCosts",
+        "value": "340,000",
+        "table": ""
+    },
+    {
+        "label": "Other comprehensive loss",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "11,011",
+        "table": ""
+    },
+    {
+        "label": "Other comprehensive loss",
+        "tag": "us-gaap:OtherComprehensiveIncomeLossNetOfTax",
+        "value": "11,011",
+        "table": ""
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,238,776",
+        "table": ""
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,238,776",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:SharesOutstanding",
+        "value": "7,291,776",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,292",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "7,292",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "385,686",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "29,649,124",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "20,448",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "23,820,946",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "24,575",
+        "table": ""
+    },
+    {
+        "label": "Balance \u2013 September 30, 2024",
+        "tag": "us-gaap:StockholdersEquity",
+        "value": "5,445,657",
+        "table": ""
+    },
+    {
+        "label": "Net Loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "3,923,401",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net Loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,238,776",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gain on sale of building",
+        "tag": "us-gaap:GainLossOnSaleOfProperty",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Gain on sale of building",
+        "tag": "us-gaap:GainLossOnSaleOfProperty",
+        "value": "3,181,706",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Bad debt expense",
+        "tag": "us-gaap:ProvisionForDoubtfulAccounts",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Bad debt expense",
+        "tag": "us-gaap:ProvisionForDoubtfulAccounts",
+        "value": "4,459",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Inventory reserve",
+        "tag": "us-gaap:InventoryWriteDown",
+        "value": "1,644",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Inventory reserve",
+        "tag": "us-gaap:InventoryWriteDown",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Depreciation expense",
+        "tag": "us-gaap:Depreciation",
+        "value": "17,231",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Depreciation expense",
+        "tag": "us-gaap:Depreciation",
+        "value": "72,738",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Unrealized (gain) and loss on marketable equity securities",
+        "tag": "us-gaap:DebtAndEquitySecuritiesUnrealizedGainLoss",
+        "value": "18,888",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Unrealized (gain) and loss on marketable equity securities",
+        "tag": "us-gaap:DebtAndEquitySecuritiesUnrealizedGainLoss",
+        "value": "9,692",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock-based compensation \u2013 shares",
+        "tag": "FCUV:ShareBasedCompensationSharesValue",
+        "value": "309,062",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock-based compensation \u2013 shares",
+        "tag": "FCUV:ShareBasedCompensationSharesValue",
+        "value": "322,833",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation related to discount on shares sold to related parties",
+        "tag": "FCUV:StockBasedCompensationRelatedToDiscountOnSharesSoldToRelatedParties",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation related to discount on shares sold to related parties",
+        "tag": "FCUV:StockBasedCompensationRelatedToDiscountOnSharesSoldToRelatedParties",
+        "value": "340,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation \u2013 options",
+        "tag": "FCUV:ShareBasedCompensationOptionsValue",
+        "value": "30,852",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock based compensation \u2013 options",
+        "tag": "FCUV:ShareBasedCompensationOptionsValue",
+        "value": "110,985",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Accounts receivable",
+        "tag": "us-gaap:IncreaseDecreaseInAccountsReceivable",
+        "value": "1,541",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Accounts receivable",
+        "tag": "us-gaap:IncreaseDecreaseInAccountsReceivable",
+        "value": "9,069",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Inventories",
+        "tag": "us-gaap:IncreaseDecreaseInInventories",
+        "value": "13,943",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Inventories",
+        "tag": "us-gaap:IncreaseDecreaseInInventories",
+        "value": "196,749",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other receivable",
+        "tag": "us-gaap:IncreaseDecreaseInOtherReceivables",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other receivable",
+        "tag": "us-gaap:IncreaseDecreaseInOtherReceivables",
+        "value": "20,407",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Deposit",
+        "tag": "FCUV:IncreaseDecreaseInOperatingDeposits",
+        "value": "2,604",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Deposit",
+        "tag": "FCUV:IncreaseDecreaseInOperatingDeposits",
+        "value": "41,435",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Prepaid expenses",
+        "tag": "us-gaap:IncreaseDecreaseInPrepaidExpense",
+        "value": "6,665",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Prepaid expenses",
+        "tag": "us-gaap:IncreaseDecreaseInPrepaidExpense",
+        "value": "36,480",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Operating lease right-of-use asset",
+        "tag": "us-gaap:OperatingLeaseImpairmentLoss",
+        "value": "72,298",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Operating lease right-of-use asset",
+        "tag": "us-gaap:OperatingLeaseImpairmentLoss",
+        "value": "65,364",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Accounts payable and accrued liabilities",
+        "tag": "us-gaap:IncreaseDecreaseInOtherAccountsPayableAndAccruedLiabilities",
+        "value": "14,347",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Accounts payable and accrued liabilities",
+        "tag": "us-gaap:IncreaseDecreaseInOtherAccountsPayableAndAccruedLiabilities",
+        "value": "114,831",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other current liabilities",
+        "tag": "us-gaap:IncreaseDecreaseInOtherCurrentLiabilities",
+        "value": "68,204",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other current liabilities",
+        "tag": "us-gaap:IncreaseDecreaseInOtherCurrentLiabilities",
+        "value": "6,496",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Lease liabilities",
+        "tag": "us-gaap:IncreaseDecreaseInOperatingLeaseLiability",
+        "value": "95,806",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Lease liabilities",
+        "tag": "us-gaap:IncreaseDecreaseInOperatingLeaseLiability",
+        "value": "80,523",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other liabilities",
+        "tag": "FCUV:IncreaseDecreaseInOtherLiabilities",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Other liabilities",
+        "tag": "FCUV:IncreaseDecreaseInOtherLiabilities",
+        "value": "12,335",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows used in operating activities from continuing operations",
+        "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+        "value": "3,709,104",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows used in operating activities from continuing operations",
+        "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+        "value": "3,724,122",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows provided by operating activities from discontinued operations",
+        "tag": "us-gaap:CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows provided by operating activities from discontinued operations",
+        "tag": "us-gaap:CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations",
+        "value": "65,221",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows used in operating activities",
+        "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "value": "3,709,104",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows used in operating activities",
+        "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "value": "3,658,901",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Purchase of property and equipment",
+        "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+        "value": "27,318",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Purchase of property and equipment",
+        "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+        "value": "13,250",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Proceeds from sale of property",
+        "tag": "us-gaap:ProceedsFromSaleOfPropertyPlantAndEquipment",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Proceeds from sale of property",
+        "tag": "us-gaap:ProceedsFromSaleOfPropertyPlantAndEquipment",
+        "value": "7,145,808",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows provided by (used in) investing activities",
+        "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+        "value": "27,318",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows provided by (used in) investing activities",
+        "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+        "value": "7,132,558",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Proceeds from third party loan",
+        "tag": "us-gaap:ProceedsFromNotesPayable",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Proceeds from third party loan",
+        "tag": "us-gaap:ProceedsFromNotesPayable",
+        "value": "350,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Proceeds from related party loan",
+        "tag": "us-gaap:ProceedsFromRelatedPartyDebt",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Proceeds from related party loan",
+        "tag": "us-gaap:ProceedsFromRelatedPartyDebt",
+        "value": "1,101,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Repayment on related party loan",
+        "tag": "us-gaap:RepaymentsOfRelatedPartyDebt",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Repayment on related party loan",
+        "tag": "us-gaap:RepaymentsOfRelatedPartyDebt",
+        "value": "2,101,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Repayment on third party loan",
+        "tag": "us-gaap:RepaymentsOfNotesPayable",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Repayment on third party loan",
+        "tag": "us-gaap:RepaymentsOfNotesPayable",
+        "value": "275,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "FCUV:ProceedsFromStockIssuedForPlacementAgent",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for placement agent",
+        "tag": "FCUV:ProceedsFromStockIssuedForPlacementAgent",
+        "value": "1,086,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "us-gaap:ProceedsFromIssuanceOfPrivatePlacement",
+        "value": "822,501",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Stock issued for private placement",
+        "tag": "us-gaap:ProceedsFromIssuanceOfPrivatePlacement",
+        "value": "1,290,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Purchases of treasury stock",
+        "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+        "value": "249,675",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Purchases of treasury stock",
+        "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows provided by financing activities",
+        "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+        "value": "572,826",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net cash flows provided by financing activities",
+        "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+        "value": "1,451,000",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Effect of exchange rate",
+        "tag": "us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        "value": "14,838",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Effect of exchange rate",
+        "tag": "us-gaap:EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        "value": "11,681",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net change in cash",
+        "tag": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+        "value": "3,178,434",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Net change in cash",
+        "tag": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+        "value": "4,912,976",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash beginning of period",
+        "tag": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        "value": "3,589,318",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash beginning of period",
+        "tag": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        "value": "428,254",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash end of period",
+        "tag": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        "value": "410,884",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash end of period",
+        "tag": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        "value": "5,341,230",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash paid for income taxes",
+        "tag": "us-gaap:IncomeTaxesPaidNet",
+        "value": "3,807",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash paid for income taxes",
+        "tag": "us-gaap:IncomeTaxesPaidNet",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash paid for interest",
+        "tag": "us-gaap:InterestPaidNet",
+        "value": "\u2013",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Cash paid for interest",
+        "tag": "us-gaap:InterestPaidNet",
+        "value": "112,038",
+        "table": "(UNAUDITED)"
+    },
+    {
+        "label": "Customer A",
+        "tag": "us-gaap:Revenues",
+        "value": "28,500",
+        "table": ""
+    },
+    {
+        "label": "Customer A",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "99",
+        "table": ""
+    },
+    {
+        "label": "Customer A",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer A",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer B",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer B",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer B",
+        "tag": "us-gaap:Revenues",
+        "value": "37,981",
+        "table": ""
+    },
+    {
+        "label": "Customer B",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "51",
+        "table": ""
+    },
+    {
+        "label": "Customer C",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer C",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer C",
+        "tag": "us-gaap:Revenues",
+        "value": "18,923",
+        "table": ""
+    },
+    {
+        "label": "Customer C",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "25",
+        "table": ""
+    },
+    {
+        "label": "Customer A",
+        "tag": "us-gaap:Revenues",
+        "value": "132,531",
+        "table": ""
+    },
+    {
+        "label": "Customer A",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "52",
+        "table": ""
+    },
+    {
+        "label": "Customer A",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer A",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer D",
+        "tag": "us-gaap:Revenues",
+        "value": "80,942",
+        "table": ""
+    },
+    {
+        "label": "Customer D",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "32",
+        "table": ""
+    },
+    {
+        "label": "Customer D",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer D",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer E",
+        "tag": "us-gaap:Revenues",
+        "value": "26,019",
+        "table": ""
+    },
+    {
+        "label": "Customer E",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "10",
+        "table": ""
+    },
+    {
+        "label": "Customer E",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer E",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer F",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer F",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer F",
+        "tag": "us-gaap:Revenues",
+        "value": "69,325",
+        "table": ""
+    },
+    {
+        "label": "Customer F",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "26",
+        "table": ""
+    },
+    {
+        "label": "Customer G",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer G",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer G",
+        "tag": "us-gaap:Revenues",
+        "value": "51,761",
+        "table": ""
+    },
+    {
+        "label": "Customer G",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "20",
+        "table": ""
+    },
+    {
+        "label": "Customer H",
+        "tag": "us-gaap:Revenues",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer H",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Customer H",
+        "tag": "us-gaap:Revenues",
+        "value": "37,981",
+        "table": ""
+    },
+    {
+        "label": "Customer H",
+        "tag": "FCUV:ConcentrationRiskPercentage",
+        "value": "14",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "43,548",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "43,548",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "43,548",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "43,548",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "24,660",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Stock",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "24,660",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "24,660",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total assets measured at fair value",
+        "tag": "us-gaap:FairValueNetAssetLiability",
+        "value": "24,660",
+        "table": ""
+    },
+    {
+        "label": "Stock options",
+        "tag": "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount",
+        "value": "76,137",
+        "table": ""
+    },
+    {
+        "label": "Stock options",
+        "tag": "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount",
+        "value": "62,637",
+        "table": ""
+    },
+    {
+        "label": "China Yuan (RMB)",
+        "tag": "FCUV:ForeignCurrencyExchangeRateTranslation2",
+        "value": "7.2197",
+        "table": ""
+    },
+    {
+        "label": "China Yuan (RMB)",
+        "tag": "FCUV:ForeignCurrencyExchangeRateTranslation2",
+        "value": "7.1843",
+        "table": ""
+    },
+    {
+        "label": "United States Dollar ($)",
+        "tag": "FCUV:ForeignCurrencyExchangeRateTranslation2",
+        "value": "1.0000",
+        "table": ""
+    },
+    {
+        "label": "United States Dollar ($)",
+        "tag": "FCUV:ForeignCurrencyExchangeRateTranslation2",
+        "value": "1.0000",
+        "table": ""
+    },
+    {
+        "label": "China Yuan (RMB)",
+        "tag": "us-gaap:ForeignCurrencyExchangeRateTranslation1",
+        "value": "7.198",
+        "table": "September 30,"
+    },
+    {
+        "label": "China Yuan (RMB)",
+        "tag": "us-gaap:ForeignCurrencyExchangeRateTranslation1",
+        "value": "7.2975",
+        "table": "September 30,"
+    },
+    {
+        "label": "United States Dollar ($)",
+        "tag": "us-gaap:ForeignCurrencyExchangeRateTranslation1",
+        "value": "1.0000",
+        "table": "September 30,"
+    },
+    {
+        "label": "United States Dollar ($)",
+        "tag": "us-gaap:ForeignCurrencyExchangeRateTranslation1",
+        "value": "1.0000",
+        "table": "September 30,"
+    },
+    {
+        "label": "Finished goods",
+        "tag": "us-gaap:InventoryFinishedGoods",
+        "value": "351,028",
+        "table": "Note 4 \u2013Inventory"
+    },
+    {
+        "label": "Finished goods",
+        "tag": "us-gaap:InventoryFinishedGoods",
+        "value": "337,085",
+        "table": "Note 4 \u2013Inventory"
+    },
+    {
+        "label": "Less: Inventory reserve",
+        "tag": "us-gaap:InventoryValuationReserves",
+        "value": "212,658",
+        "table": "Note 4 \u2013Inventory"
+    },
+    {
+        "label": "Less: Inventory reserve",
+        "tag": "us-gaap:InventoryValuationReserves",
+        "value": "211,014",
+        "table": "Note 4 \u2013Inventory"
+    },
+    {
+        "label": "Inventory",
+        "tag": "us-gaap:InventoryNet",
+        "value": "138,370",
+        "table": "Note 4 \u2013Inventory"
+    },
+    {
+        "label": "Inventory",
+        "tag": "us-gaap:InventoryNet",
+        "value": "126,071",
+        "table": "Note 4 \u2013Inventory"
+    },
+    {
+        "label": "Building improvement",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "14,620",
+        "table": ""
+    },
+    {
+        "label": "Building improvement",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "14,620",
+        "table": ""
+    },
+    {
+        "label": "Furniture and fixtures",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "42,404",
+        "table": ""
+    },
+    {
+        "label": "Furniture and fixtures",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "42,033",
+        "table": ""
+    },
+    {
+        "label": "Equipment",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "166,772",
+        "table": ""
+    },
+    {
+        "label": "Equipment",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "137,966",
+        "table": ""
+    },
+    {
+        "label": "Software",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "1,995",
+        "table": ""
+    },
+    {
+        "label": "Software",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "1,995",
+        "table": ""
+    },
+    {
+        "label": "Total cost",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "225,791",
+        "table": ""
+    },
+    {
+        "label": "Total cost",
+        "tag": "us-gaap:PropertyPlantAndEquipmentGross",
+        "value": "196,614",
+        "table": ""
+    },
+    {
+        "label": "Less accumulated depreciation",
+        "tag": "us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment",
+        "value": "154,081",
+        "table": ""
+    },
+    {
+        "label": "Less accumulated depreciation",
+        "tag": "us-gaap:AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment",
+        "value": "136,129",
+        "table": ""
+    },
+    {
+        "label": "Property and equipment, net",
+        "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+        "value": "71,710",
+        "table": ""
+    },
+    {
+        "label": "Property and equipment, net",
+        "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+        "value": "60,485",
+        "table": ""
+    },
+    {
+        "label": "Operating lease right-of-use assets, net",
+        "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+        "value": "37,658",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Operating lease right-of-use assets, net",
+        "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+        "value": "108,270",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Lease liabilities, current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+        "value": "20,534",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Lease liabilities, current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+        "value": "106,706",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Lease liabilities, less current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+        "value": "\u2013",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Lease liabilities, less current portion",
+        "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+        "value": "8,114",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Operating lease",
+        "tag": "FCUV:OperatingLeaseWeightedAverageRemainingLeaseTerm2",
+        "value": "0.33 to 0.50 years",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Operating lease",
+        "tag": "FCUV:OperatingLeaseWeightedAverageRemainingLeaseTerm2",
+        "value": "1.08 to 1.25 years",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Operating lease",
+        "tag": "us-gaap:OperatingLeaseWeightedAverageDiscountRatePercent",
+        "value": "10",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Operating lease",
+        "tag": "us-gaap:OperatingLeaseWeightedAverageDiscountRatePercent",
+        "value": "10",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Year ending December 31, 2025",
+        "tag": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsRemainderOfFiscalYear",
+        "value": "13,518",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Year ending December 31, 2026",
+        "tag": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths",
+        "value": "8,215",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Total minimum lease payment",
+        "tag": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
+        "value": "21,733",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Less: imputed interest",
+        "tag": "us-gaap:LesseeOperatingLeaseLiabilityUndiscountedExcessAmount",
+        "value": "1,199",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Present value of future minimum lease payments",
+        "tag": "us-gaap:OperatingLeaseLiability",
+        "value": "20,534",
+        "table": "Note 6 \u2013Leases"
+    },
+    {
+        "label": "Risk-free interest rate",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsRiskFreeInterestRate",
+        "value": "3.45",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Expected life of the options",
+        "tag": "us-gaap:SharebasedCompensationArrangementBySharebasedPaymentAwardFairValueAssumptionsExpectedTerm1",
+        "value": "5.5",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Expected volatility",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsExpectedVolatilityRate",
+        "value": "128.40",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Expected dividend yield",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardFairValueAssumptionsExpectedDividendRate",
+        "value": "0",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at December 31, 2024",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber",
+        "value": "62,637",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at December 31, 2024",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice",
+        "value": "35.96",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at December 31, 2024",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsOutstandingWeightedAverageRemainingContractualTerms",
+        "value": "6.74",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at December 31, 2024",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingIntrinsicValue",
+        "value": "\u2013",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Granted",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriodGross",
+        "value": "13,500",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Granted",
+        "tag": "us-gaap:ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsGrantsInPeriodWeightedAverageExercisePrice",
+        "value": "3.45",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Exercised",
+        "tag": "us-gaap:StockIssuedDuringPeriodSharesStockOptionsExercised",
+        "value": "\u2013",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Exercised",
+        "tag": "us-gaap:ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsExercisesInPeriodWeightedAverageExercisePrice",
+        "value": "\u2013",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Cancelled or forfeited",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsForfeituresInPeriod",
+        "value": "\u2013",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Cancelled or forfeited",
+        "tag": "us-gaap:ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsForfeituresInPeriodWeightedAverageExercisePrice",
+        "value": "\u2013",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at September 30, 2025",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber",
+        "value": "76,137",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at September 30, 2025",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice",
+        "value": "30.20",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at September 30, 2025",
+        "tag": "FCUV:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsOutstandingWeightedAverageRemainingContractualTerms1",
+        "value": "6.83",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Outstanding at September 30, 2025",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingIntrinsicValue",
+        "value": "\u2013",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Exercisable as of September 30, 2025",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisableNumber",
+        "value": "72,762",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Exercisable as of September 30, 2025",
+        "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisableWeightedAverageExercisePrice",
+        "value": "31.44",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Exercisable as of September 30, 2025",
+        "tag": "us-gaap:SharebasedCompensationSharesAuthorizedUnderStockOptionPlansExercisePriceRangeExercisableOptionsWeightedAverageRemainingContractualTerm2",
+        "value": "6.70",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Exercisable as of September 30, 2025",
+        "tag": "us-gaap:SharebasedCompensationArrangementBySharebasedPaymentAwardOptionsExercisableIntrinsicValue1",
+        "value": "\u2013",
+        "table": "Note 7 \u2013Stockholders\u2019 Equity"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationRevenue",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationRevenue",
+        "value": "2,600",
+        "table": ""
+    },
+    {
+        "label": "Cost of Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationCostsOfGoodsSold",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Cost of Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationCostsOfGoodsSold",
+        "value": "29,079",
+        "table": ""
+    },
+    {
+        "label": "Gross Loss",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGrossProfitLoss",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Gross Loss",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGrossProfitLoss",
+        "value": "26,479",
+        "table": ""
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGeneralAndAdministrativeExpense",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGeneralAndAdministrativeExpense",
+        "value": "1,648",
+        "table": ""
+    },
+    {
+        "label": "Total Operating Expenses",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingExpense",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total Operating Expenses",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingExpense",
+        "value": "1,648",
+        "table": ""
+    },
+    {
+        "label": "Loss from Operations",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingIncomeLoss",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Loss from Operations",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingIncomeLoss",
+        "value": "28,127",
+        "table": ""
+    },
+    {
+        "label": "Other income, net",
+        "tag": "FCUV:DisposalGroupIncludingDiscontinuedOperationOtherIncome1",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Other income, net",
+        "tag": "FCUV:DisposalGroupIncludingDiscontinuedOperationOtherIncome1",
+        "value": "1,343",
+        "table": ""
+    },
+    {
+        "label": "Total other income, net",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOtherIncome",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total other income, net",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOtherIncome",
+        "value": "1,343",
+        "table": ""
+    },
+    {
+        "label": "Net Loss",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Net Loss",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "26,784",
+        "table": ""
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationRevenue",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationRevenue",
+        "value": "50,772",
+        "table": ""
+    },
+    {
+        "label": "Cost of Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationCostsOfGoodsSold",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Cost of Revenue",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationCostsOfGoodsSold",
+        "value": "195,114",
+        "table": ""
+    },
+    {
+        "label": "Gross Loss",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGrossProfitLoss",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Gross Loss",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGrossProfitLoss",
+        "value": "144,342",
+        "table": ""
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGeneralAndAdministrativeExpense",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationGeneralAndAdministrativeExpense",
+        "value": "136,985",
+        "table": ""
+    },
+    {
+        "label": "Total Operating Expenses",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingExpense",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total Operating Expenses",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingExpense",
+        "value": "136,985",
+        "table": ""
+    },
+    {
+        "label": "Loss from Operations",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingIncomeLoss",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Loss from Operations",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOperatingIncomeLoss",
+        "value": "281,327",
+        "table": ""
+    },
+    {
+        "label": "Other income, net",
+        "tag": "FCUV:DisposalGroupIncludingDiscontinuedOperationOtherIncome1",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Other income, net",
+        "tag": "FCUV:DisposalGroupIncludingDiscontinuedOperationOtherIncome1",
+        "value": "3,504",
+        "table": ""
+    },
+    {
+        "label": "Total other income, net",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOtherIncome",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Total other income, net",
+        "tag": "us-gaap:DisposalGroupIncludingDiscontinuedOperationOtherIncome",
+        "value": "3,504",
+        "table": ""
+    },
+    {
+        "label": "Net Loss",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "\u2013",
+        "table": ""
+    },
+    {
+        "label": "Net Loss",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "277,823",
+        "table": ""
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "value": "26,019",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "value": "228,255",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "value": "254,274",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "21,835",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "215,919",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "237,754",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Gross profit",
+        "tag": "us-gaap:GrossProfit",
+        "value": "4,184",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Gross profit",
+        "tag": "us-gaap:GrossProfit",
+        "value": "12,336",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Gross profit",
+        "tag": "us-gaap:GrossProfit",
+        "value": "16,520",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "1,165",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "57,609",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "58,774",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Compensation \u2013 officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "\u2013",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Compensation \u2013 officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "375,725",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Compensation \u2013 officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "375,725",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "441,507",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "686,126",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "1,127,633",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "\u2013",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "1,224,063",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "1,224,063",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "2,524",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "1,222,464",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "1,224,988",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total operating expense",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "445,196",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total operating expense",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "3,565,987",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total operating expense",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "4,011,183",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "441,012",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "3,553,651",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "3,994,663",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "1",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "71,261",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "71,262",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "441,011",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "3,482,390",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "3,923,401",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "value": "21,039",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "value": "243,915",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Revenue",
+        "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "value": "264,954",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "23,343",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "104,343",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Cost of revenue",
+        "tag": "us-gaap:CostOfRevenue",
+        "value": "127,686",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Gross profit (loss)",
+        "tag": "us-gaap:GrossProfit",
+        "value": "2,304",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Gross profit (loss)",
+        "tag": "us-gaap:GrossProfit",
+        "value": "139,572",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Gross profit (loss)",
+        "tag": "us-gaap:GrossProfit",
+        "value": "137,268",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "24,667",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "71,360",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Selling expense",
+        "tag": "us-gaap:SellingExpense",
+        "value": "96,027",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Compensation \u2013 officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "\u2013",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Compensation \u2013 officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "687,303",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Compensation \u2013 officers and directors",
+        "tag": "us-gaap:OfficersCompensation",
+        "value": "687,303",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "111,600",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "836,441",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Research and development",
+        "tag": "us-gaap:ResearchAndDevelopmentExpense",
+        "value": "948,041",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "\u2013",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "985,368",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Professional fees",
+        "tag": "us-gaap:ProfessionalAndContractServicesExpense",
+        "value": "985,368",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "18,077",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "1,594,658",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "General and administrative",
+        "tag": "us-gaap:GeneralAndAdministrativeExpense",
+        "value": "1,612,735",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total operating expense",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "154,344",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total operating expense",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "4,175,130",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total operating expense",
+        "tag": "us-gaap:OperatingExpenses",
+        "value": "4,329,474",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "156,648",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "4,035,558",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from operations",
+        "tag": "us-gaap:OperatingIncomeLoss",
+        "value": "4,192,206",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "1,329",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "3,229,924",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Total other income",
+        "tag": "us-gaap:NonoperatingIncomeExpense",
+        "value": "3,231,253",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from discontinued operations",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "\u2013",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from discontinued operations",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "277,823",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Loss from discontinued operations",
+        "tag": "us-gaap:IncomeLossFromDiscontinuedOperationsNetOfTax",
+        "value": "277,823",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "155,319",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,083,457",
+        "table": "Note 9 \u2013Segment Reporting"
+    },
+    {
+        "label": "Net loss",
+        "tag": "us-gaap:NetIncomeLoss",
+        "value": "1,238,776",
+        "table": "Note 9 \u2013Segment Reporting"
+    }
+]
